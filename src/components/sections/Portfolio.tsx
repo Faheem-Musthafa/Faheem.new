@@ -5,63 +5,53 @@ import { Project } from '../../types';
 const projects: Project[] = [
   {
     id: 1,
-    title: 'E-Commerce Platform',
-    description: 'A modern, responsive e-commerce platform built with React and Node.js. Features include user authentication, payment processing, inventory management, and real-time analytics.',
+    title: 'Sip\'n\'Sync',
+    description: 'Sip\'n\'Sync is a modern web application for managing and registering for events. The application allows users to browse events, filter by category, and register for events they\'re interested in attending.',
     category: 'Web Development',
     imageUrl: 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=80',
-    technologies: ['React', 'Node.js', 'MongoDB', 'Stripe', 'AWS'],
-    demoUrl: '#',
-    githubUrl: '#'
+    technologies: ['React', 'Node.js'],
+    demoUrl: 'https://sip-n-sync.vercel.app/',
+    githubUrl: 'https://github.com/Faheem-Musthafa/sip-n-sync'
   },
   {
     id: 2,
     title: 'Task Management App',
-    description: 'A collaborative task management application with real-time updates, team collaboration features, and advanced project tracking capabilities.',
+    description: 'A professional, modern web application for real-time road condition reporting and community safety. Built with React, TypeScript, and Supabase for instant updates and seamless user experience.',
     category: 'Web Development',
     imageUrl: 'https://images.unsplash.com/photo-1611224923853-80b023f02d71?auto=format&fit=crop&w=800&q=80',
-    technologies: ['React', 'TypeScript', 'Firebase', 'Material-UI'],
-    demoUrl: '#',
-    githubUrl: '#'
+    technologies: ['React', 'google-sheet' , 'map'],
+    demoUrl: 'https://hackathon-kappa-henna.vercel.app/',
+    githubUrl: 'https://github.com/Faheem-Musthafa/Route-Report-system'
   },
   {
     id: 3,
-    title: 'Mobile Banking App',
-    description: 'Secure and intuitive mobile banking application with biometric authentication, transaction history, and budget tracking features.',
-    category: 'Mobile Development',
-    imageUrl: 'https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80',
-    technologies: ['React Native', 'Firebase', 'Redux', 'Expo'],
-    demoUrl: '#',
-    githubUrl: '#'
+    title: 'Booking System',
+    description: 'A simple booking system',
+    category: 'Web Development',
+    imageUrl: 'https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=800&q=80',
+    technologies: ['React', 'Node.js'],
+    demoUrl: 'https://book-me-xi.vercel.app/',
+    githubUrl: 'https://github.com/Faheem-Musthafa/BookMe'
   },
   {
     id: 4,
-    title: 'Brand Identity Design',
-    description: 'Complete brand identity design for a tech startup, including logo design, color palette, typography, and brand guidelines.',
-    category: 'Design',
-    imageUrl: 'https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=800&q=80',
-    technologies: ['Figma', 'Adobe Illustrator', 'Photoshop'],
-    demoUrl: '#',
-    githubUrl: '#'
-  },
-  {
-    id: 5,
-    title: 'Analytics Dashboard',
-    description: 'Real-time analytics dashboard with interactive charts, data visualization, and customizable reporting features for business intelligence.',
-    category: 'Web Development',
-    imageUrl: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80',
-    technologies: ['Vue.js', 'D3.js', 'Python', 'PostgreSQL'],
-    demoUrl: '#',
-    githubUrl: '#'
-  },
-  {
-    id: 6,
-    title: 'Restaurant Website',
-    description: 'Modern restaurant website with online reservation system, menu management, and customer review integration.',
+    title: 'Portfolio Website',
+    description: 'A personal portfolio website to showcase my skills and projects. Built with React and Tailwind CSS for a modern, responsive design.',
     category: 'Web Development',
     imageUrl: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80',
-    technologies: ['Next.js', 'Tailwind CSS', 'Sanity CMS'],
+    technologies: ['Html', 'CSS'],
+    demoUrl: 'https://fawaz-portfoilio.vercel.app/',
+    githubUrl: 'https://github.com/Faheem-Musthafa/Fawaz_portfoilio'
+  },
+  {
+    id : 5,
+    title: 'Speed Typing',
+    description: 'A simple speed typing game to test your typing skills. Built with React and TypeScript for a fun and interactive experience.',
+    category: 'Web Development',
+    imageUrl: 'https://images.unsplash.com/photo-1521790982508-1b2f0c3d4c5e?auto=format&fit=crop&w=800&q=80',
+    technologies: ['React', 'css' , 'js' , 'Fire base'],
     demoUrl: '#',
-    githubUrl: '#'
+    githubUrl: 'https://github.com/Faheem-Musthafa/Min-Project-Speed-Typing'
   }
 ];
 

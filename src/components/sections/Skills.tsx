@@ -15,22 +15,11 @@ const Skills = () => {
       skills: ['Node.js', 'Python', 'PostgreSQL', 'MongoDB', 'GraphQL', 'REST APIs'],
       color: 'green'
     },
-    {
-      title: 'Mobile Development',
-      icon: <Smartphone className="text-purple-600" size={32} />,
-      skills: ['React Native', 'Flutter', 'iOS', 'Android', 'Expo', 'Firebase'],
-      color: 'purple'
-    },
-    {
-      title: 'Design & UX',
-      icon: <Palette className="text-pink-600" size={32} />,
-      skills: ['Figma', 'Adobe XD', 'Sketch', 'Photoshop', 'Illustrator', 'Prototyping'],
-      color: 'pink'
-    },
+    
     {
       title: 'DevOps & Tools',
       icon: <Globe className="text-orange-600" size={32} />,
-      skills: ['AWS', 'Docker', 'Git', 'CI/CD', 'Linux', 'Kubernetes'],
+      skills: [ 'Docker', 'Git',  'Linux'],
       color: 'orange'
     },
     {

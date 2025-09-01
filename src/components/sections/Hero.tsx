@@ -18,8 +18,8 @@ const Hero = () => {
                 <span className="block">& Designer</span>
               </h1>
               <p className="text-xl text-gray-600 max-w-lg">
-                I craft beautiful digital experiences with modern web technologies. 
-                Specializing in React, TypeScript, and user-centered design.
+                I design and build intuitive digital experiences, 
+                specializing in React, TypeScript, and user-centered design
               </p>
             </div>
 
@@ -41,7 +41,7 @@ const Hero = () => {
                 href="/resume.pdf"
                 className="inline-flex items-center justify-center px-6 py-4 text-gray-600 hover:text-gray-900 transition-colors"
               >
-                <Download size={20} className="mr-2" />
+                <Download size={20} className="mr-2" href='' />
                 Resume
               </a>
             </div>
@@ -51,19 +51,19 @@ const Hero = () => {
               <span className="text-gray-500 text-sm">Follow me:</span>
               <div className="flex space-x-4">
                 <a 
-                  href="#" 
+                  href="https://github.com/Faheem-Musthafa" 
                   className="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center text-gray-600 hover:bg-blue-100 hover:text-blue-600 transition-all duration-300"
                 >
                   <Github size={20} />
                 </a>
                 <a 
-                  href="#" 
+                  href="https://www.linkedin.com/in/faheem-musthafa-cp/" 
                   className="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center text-gray-600 hover:bg-blue-100 hover:text-blue-600 transition-all duration-300"
                 >
                   <Linkedin size={20} />
                 </a>
                 <a 
-                  href="#" 
+                  href="mailto:faheemcp241@gmail.com" 
                   className="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center text-gray-600 hover:bg-blue-100 hover:text-blue-600 transition-all duration-300"
                 >
                   <Mail size={20} />
@@ -76,7 +76,7 @@ const Hero = () => {
           <div className="relative">
             <div className="relative z-10">
               <img
-                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80"
+                src="Public/images/My pic.jpg"
                 alt="Professional headshot"
                 className="w-full max-w-md mx-auto rounded-2xl shadow-2xl"
               />

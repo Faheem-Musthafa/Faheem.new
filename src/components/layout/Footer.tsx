@@ -43,7 +43,7 @@ const Footer = () => {
             <ul className="space-y-2">
               <li><span className="text-gray-400">Web Development</span></li>
               <li><span className="text-gray-400">UI/UX Design</span></li>
-              <li><span className="text-gray-400">Mobile Apps</span></li>
+              <li><span className="text-gray-400">Web Security Auditing</span></li>
               <li><span className="text-gray-400">Consulting</span></li>
             </ul>
           </div>

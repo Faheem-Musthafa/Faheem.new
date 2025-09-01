@@ -3,9 +3,9 @@ import { Award, Users, Coffee, Clock } from 'lucide-react';
 
 const About = () => {
   const stats = [
-    { icon: <Award className="text-blue-600" size={24} />, value: '5+', label: 'Years Experience' },
-    { icon: <Users className="text-green-600" size={24} />, value: '50+', label: 'Happy Clients' },
-    { icon: <Coffee className="text-orange-600" size={24} />, value: '200+', label: 'Projects Completed' },
+    { icon: <Award className="text-blue-600" size={24} />, value: '2+', label: 'Years Experience' },
+    { icon: <Users className="text-green-600" size={24} />, value: '15+', label: 'Happy Clients' },
+    { icon: <Coffee className="text-orange-600" size={24} />, value: '30+', label: 'Projects Completed' },
     { icon: <Clock className="text-purple-600" size={24} />, value: '24/7', label: 'Support Available' }
   ];
 
